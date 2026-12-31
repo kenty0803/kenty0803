@@ -24,4 +24,5 @@
 | 2025年5月〜 | 2026年5月〜 | 2026年3月〜 |
 
 担当：ゲームデザイン、テストプレイ、説明書、販売（アートワーク：Maeharu）<br>
+遊んだ人の感想：[ムジカク人狼 感想まとめ（posfie）](https://share.google/6jMA4BgqhfeUaVCBL)<br>
 制作記録：[作者の労働力は無限『いただき都道府県』](https://note.com/kenty_tarodai/n/ncc680b655af1)
